@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "heilos-civic-analytics"
+version = "1.0.0"
+description = "Browser-portable civic data aggregation and descriptive analytics"
+requires-python = ">=3.10"
+dependencies = []
+[project.optional-dependencies]
+test = ["pytest>=8"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

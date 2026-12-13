@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+.pytest_cache/
+target/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+frontend/public/wasm/
+frontend/public/pyodide/
+frontend/public/python/

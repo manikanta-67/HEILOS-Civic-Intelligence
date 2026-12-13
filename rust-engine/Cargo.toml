@@ -1,0 +1,16 @@
+[package]
+name = "heilos-civic-engine"
+version = "1.0.0"
+edition = "2021"
+description = "Deterministic civic issue classification and prioritization core"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+default = []
+wasm = ["dep:wasm-bindgen"]
+
+[dependencies]
+wasm-bindgen = { version = "0.2", optional = true }
